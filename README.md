@@ -1,6 +1,11 @@
 # NEAT in modern C++
 
+**NeuroEvolution of Augmenting Topologies from scratch in C++17: evolves network weights and structure, needs about the paper's evaluation budget on double-pole balancing, and learns to play a dodge game.**
+
 [![CI](https://github.com/fekoester/NEAT-Implementation/actions/workflows/ci.yml/badge.svg)](https://github.com/fekoester/NEAT-Implementation/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C.svg)
+![dependencies](https://img.shields.io/badge/dependencies-none%20%28SFML%20optional%29-brightgreen.svg)
 
 A from-scratch implementation of **NeuroEvolution of Augmenting Topologies** ([Stanley & Miikkulainen, 2002](https://nn.cs.utexas.edu/downloads/papers/stanley.ec02.pdf)).
 NEAT evolves both the weights *and* the structure of neural networks, starting from minimal networks and adding nodes and
@@ -169,6 +174,17 @@ results/        benchmark outputs used in this README
 legacy/         the 2017 implementation
 ```
 
-## License
+## References
 
-No license file yet. Add one (e.g. MIT) if you want others to reuse the code.
+- K. O. Stanley, R. Miikkulainen, *Evolving Neural Networks through Augmenting Topologies*, Evolutionary Computation **10**(2), 99–127 (2002), [paper](https://nn.cs.utexas.edu/downloads/papers/stanley.ec02.pdf). This repository is an independent implementation.
+
+## Related projects
+
+- [World-Simulation](https://github.com/fekoester/World-Simulation): neural-network organisms whose brains evolve by mutation and selection on a Perlin-noise island.
+- [Multiplexed-Neural-Networks](https://github.com/fekoester/Multiplexed-Neural-Networks): networks whose weights are set per sample by a control network (C++17).
+- [Ant-Simulation](https://github.com/fekoester/Ant-Simulation): ant colonies foraging with pheromone trails.
+- [EchoMario](https://github.com/fekoester/EchoMario): a frozen random recurrent network that learns to play a platformer.
+
+## Licence
+
+MIT, see [`LICENSE`](LICENSE).
